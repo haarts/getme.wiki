@@ -1,6 +1,6 @@
 # My setup
 
-I have a N2930@1.83GHz Zotac Zbox running Ubuntu 14.04.
+I have a Intel Celeron N2930 at 1.83GHz Zotac Zbox running Ubuntu 14.04.
 
 1. For downloading: [Deluged](http://deluge-torrent.org/) with a watchdir
 2. For find episodes: [GetMe](https://github.com/haarts/getme) in a Cronjob

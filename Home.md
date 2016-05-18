@@ -1,5 +1,5 @@
 # My setup
-I have a Intel Celeron N2930 at 1.83GHz Zotac Zbox running Ubuntu 16.04.
+I have a Intel Celeron N2930 at 1.83GHz Zotac Zbox running Ubuntu 16.04. I'm using the Fish shell.
 
 1. For downloading: [Transmission](https://www.transmissionbt.com) with a watchdir. I'm using multiple instances of the Transmission daemon:
     1. `adduser --home /var/lib/transmission-daemon-getme --disabled-login getme`
